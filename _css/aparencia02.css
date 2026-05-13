@@ -1,0 +1,107 @@
+style{
+    @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300&family=Raleway:wght@100&family=Roboto:wght@100&display=swap');
+   }
+   *{
+       margin: 0;
+       padding: 0;
+   }
+   body{
+       font-family:Georgia, 'Times New Roman', Times, serif;
+   }
+   header{
+       color: #8C4130;
+       font-size: 80px;
+       text-align: center;
+       padding: 30px;
+   }
+   nav{
+       position: -webkit-sticky;
+       position: sticky;top: 0;
+   }
+   nav ul{
+       background-color: #BF4B21;
+       text-align: center;
+       padding: 14px;
+   }
+   nav li{
+       display: inline;
+       padding: 40px;
+   }
+   nav li a{
+       display: inline block; color: white;
+       padding-top: 14px;
+       padding-bottom: 14px;
+       padding-right: 16px;
+       padding-left: 16px;
+       text-decoration: none;
+   }
+   nav li a:hover{
+       background-color: #D9A566;
+       border-radius: 20px;
+   }
+   section{
+       margin-right: 10%;
+       margin-left: 10%;
+   }
+   p{
+       word-spacing: 4px;
+       line-height: 140%;
+       letter-spacing: 0.5px;
+       margin-bottom: 15px;
+       margin-top: 10px;
+   }
+   h1{
+       margin-top: 10px;
+       margin-bottom: 30px;
+       color: #364559;
+       text-align: center;
+       font-size:x-large;
+   }
+   h2{
+       margin-bottom: 30px;
+       color: rgb(70, 70, 70 );
+       text-align: center;
+       font-size:large;
+   }
+   h3{
+    line-height: 16px;
+    font-weight: 300;
+    color: rgb(70, 70, 70 );
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: smaller;
+   }
+   img{
+       display: block;
+       margin-top: 10px;
+       
+   }
+   footer{
+       background-color: #BF4B21;
+       color: white;
+       padding-top: 40px;
+       padding-bottom: 40px;
+       padding-right: 30px;
+       padding-left: 30px;
+       text-align: center;
+       font-size: 12pt;
+   
+   }
+   #Noticia2 {
+    padding-left: 250px;
+    padding-right: 250px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+   }
+   #baleia {
+    padding-left: 25px;
+    padding-right: 10px;
+    padding-bottom: 15px;
+   }
+   #video{
+    padding-left: 40px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+   }
